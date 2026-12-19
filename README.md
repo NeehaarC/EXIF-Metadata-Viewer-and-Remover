@@ -1,7 +1,7 @@
 ## EXIF Metadata Viewer & Remover
 
 Author: **Neehaar C**\
-GitHub: <https://github.com/hyprblaze>
+GitHub: <https://github.com/NeehaarC>
 
 * * * * *
 

@@ -1,6 +1,6 @@
 ## EXIF Metadata Viewer & Remover
 
-Author: **Neehaar C**\
+Author: **Neehaar**\
 GitHub: <https://github.com/NeehaarC>
 
 * * * * *
